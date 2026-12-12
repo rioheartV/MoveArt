@@ -17,7 +17,7 @@
 - パラメータを振った状態でパーツを動かすと、その形がそのパラメータに保存される・揺れ物理
 - 録画・スクショ・PSD の書き出し・SmartPaint と連携して塗り直し
 
-この版の顔トラッキングは 1 日 1 時間までです。読み込めるのは PSD と MoveArt のモデルだけです。
+顔トラッキングの利用時間の制限はありません。読み込めるのは PSD と MoveArt のモデルだけです。
 
 ## SmartPaint との連携
 
@@ -66,7 +66,7 @@ A free avatar app that animates your own artwork with face tracking and lip sync
 - Move parts while a parameter is set and the shape is saved to that parameter; sway physics
 - Recording, screenshots, PSD export, repainting via SmartPaint integration
 
-Face tracking in this version is limited to 1 hour per day. Only PSD files and MoveArt models can be loaded.
+There is no time limit on face tracking. Only PSD files and MoveArt models can be loaded.
 
 ### Works with SmartPaint
 
